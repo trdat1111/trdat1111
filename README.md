@@ -26,3 +26,5 @@ Full-stack Software Engineer with ~6 years shipping production systems across Ja
 **Testing:** Playwright, Cypress
 
 **Cloud & DevOps:** AWS, Supabase, Cloudflare, Docker, Git, Linux
+
+<img src="https://profile-views.trdat1111.workers.dev/count.svg?id=profile" width="1" height="1" alt="">
